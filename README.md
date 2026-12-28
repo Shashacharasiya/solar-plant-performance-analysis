@@ -119,6 +119,22 @@ The project includes:
 - Key performance indicators
 - Plant-wise summary
 - Business insights and maintenance recommendations
+### Performance Dashboard
+
+![Dashboard](dashboard.png)
+
+### Plant-wise Performance Summary
+
+![Plant Summary](plant_summary.png)
+
+### Business Insights
+
+![Business Insights](business_insights.png)
+
+### Project Conclusion
+
+![Project Conclusion](project_conclusion.png)
+
 
 Dashboard screenshots and the completed analysis spreadsheet are available in this repository.
 
